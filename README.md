@@ -16,7 +16,7 @@ A minimalist, monochrome personal profile and digital contact card for **Amudala
 ├── index.html       # Webpage structure & semantic markup
 ├── style.css        # Monochrome styling, glassmorphism & ambient gradient orbs
 ├── app.js           # Interactive parallax effects
-├── Venkatesh.jpg    # Profile portrait photo
+├── Venkatesh.jpeg   # Profile portrait photo
 └── README.md        # Project documentation
 ```
 
